@@ -1,4 +1,4 @@
-<img src="https://media.discordapp.net/attachments/723438791821361162/740236556446466048/CerobeetleWarp.png" height="89.6px" align="left">
+<img src="https://media.discordapp.net/attachments/723438791821361162/740236556446466048/CerobeetleWarp.png" height="160.6px" align="left">
 
 # Cerobeetle
 * Demeanor - Neutral
