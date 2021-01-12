@@ -1,4 +1,4 @@
-<img src="https://media.discordapp.net/attachments/723438791821361162/740236556446466048/CerobeetleWarp.png" height="160.6px" align="left">
+<img src="https://media.discordapp.net/attachments/723438791821361162/740236556446466048/CerobeetleWarp.png" height="240.6px" align="left">
 
 # Cerobeetle
 * Demeanor - Neutral
@@ -12,6 +12,6 @@
 * Weakness - Bane of Arthopods
 * Drop - Lytra Paddleboat
 ## About
-Cerobeetles are neutral mobs that live in the warped forests. They are the protectors of their smaller warped cousins, the warpbeetles.
+Cerobeetles are neutral mobs that live in the Warped Forests. They are the protectors of their smaller cousins, the Warpbeetles.
 ### To be Added
 - Lytra Paddleboat - A trophy item. it is a boat with a special texture.
