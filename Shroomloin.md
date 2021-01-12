@@ -1,4 +1,5 @@
-![](https://media.discordapp.net/attachments/723438791821361162/779879506726879262/Shroomloin.png)
+<img src="https://media.discordapp.net/attachments/723438791821361162/779879506726879262/Shroomloin.png" height="89.6px" align="left">
+
 # Shroomloin
 * Demeanor - Neutral
 * Health points - 10
