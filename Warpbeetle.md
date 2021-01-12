@@ -8,6 +8,7 @@
 ---
 * Spawn in Groups of - 1
 * Will be Attacked by - Spider
+* Weakness - Bane of Arthopods
 * Tempted by - Crimson Fungus
 * Drop - Warplate [TBA]
 ## About
