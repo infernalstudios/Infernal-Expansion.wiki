@@ -1,4 +1,4 @@
-<img src="https://media.discordapp.net/attachments/723438791821361162/738845787039072256/warpbeetle_render.png" height="89.6px" align="left">
+<img src="https://media.discordapp.net/attachments/723438791821361162/738845787039072256/warpbeetle_render.png" height="200.0px" align="left">
 
 # Warpbeetle
 * Demeanor - Passive
