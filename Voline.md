@@ -1,4 +1,4 @@
-<img src="https://media.discordapp.net/attachments/723438791821361162/735569406490443957/New_mouth.png" height="89.6px" align="left">
+<img src="https://media.discordapp.net/attachments/723438791821361162/735569406490443957/New_mouth.png" height="240.0px" align="left">
 
 # Voline
 * Demeanor - Hostile
