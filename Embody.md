@@ -12,6 +12,6 @@
 * Will be Attacked by - Ghasts and Skeletons
 * Drop - Soul Salt Clumps (TBA)
 ## About
-Embodies spawn en-mass as they rise from the sand in a half-baked, crumbling body that serves as a temporary vessel, designed with the sole purpose of bringing you down into their "home" with them. Their loose corporeal form makes them easy to take out, as they can be defeated with a single swing from a Stone Shovel. Just make sure you're ready to multi-task, as they'll be crawling at you from all angles!
+Embodies spawn en-mass as they rise from the sand in a half-baked, crumbling body that serves as a temporary vessel, designed with the sole purpose of bringing you down into their "home" with them. Their loose corporeal form makes them easy to take out, as they can be defeated with a single swing from a Stone Sword. Just make sure you're ready to multi-task, as they'll be crawling at you from all angles!
 ### To be Added
 - Scaling Soul Sand Vertically
