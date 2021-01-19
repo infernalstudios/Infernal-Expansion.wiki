@@ -17,7 +17,7 @@ Still, if you can surpass those problems, the place offers tons of wonderful bui
 - Unstable Glowdust Sand
 - Blackstone
 - Crumbling Blackstone
-###Flora
+### Flora
 - Luminous Fungus
 - Dullthorns
 ### Mobs
