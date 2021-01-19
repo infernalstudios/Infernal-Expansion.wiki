@@ -17,6 +17,7 @@ Still, if you can surpass those problems, the place offers tons of wonderful bui
 - Unstable Glowdust Sand
 - Blackstone
 - Crumbling Blackstone
+###Flora
 - Luminous Fungus
 - Dullthorns
 ### Mobs
@@ -27,5 +28,6 @@ Still, if you can surpass those problems, the place offers tons of wonderful bui
 ### Features
 - Death Pits
 - Ravines
+- Glowdust Pillars [TBA]
 - Aether Portal Frames [TBA]
 - Skeletal Piglin Skulls [TBA]
