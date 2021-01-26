@@ -61,7 +61,7 @@
 ## Smolt
 - Concept: Hellpandaman
 - Concept Art, Texture: Nekomaster
-- Model: Sun_Dew
+- Model: yaheg
 
 ## Glaw
 - Concept Art: GLaDOS Edition
