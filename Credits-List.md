@@ -57,7 +57,6 @@
 
 ## Blindsight
 - Concept, Model, Texture: Nekomaster
-- Additional Texture Tweaks: BertDiscords
 
 ## Smolt
 - Concept: Hellpandaman
