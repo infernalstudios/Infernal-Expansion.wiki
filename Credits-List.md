@@ -82,3 +82,8 @@
 - Initial Textures: Nekomaster
 - Revised Textures: Sheddmer, Baconkami
 - Additional Textures: Nekomaster
+
+# Paintings
+- Two Pyrno: LazTheArtist
+- Pigmen: LazTheArtist
+- Voline: Crunchy
