@@ -30,7 +30,7 @@ Raaa!!
 ### Flora
 - Shroomlight Fungus - 9 can be crafted together to make a whole Shroomlight!
 ### Mobs
-- Warpbeetle - Warplate.
-- Cerobeetle - Fly on them.
+- Warpbeetle - Warplate. [TBA]
+- Cerobeetle - Fly on them. [TBA]
 ### Sub-biomes
-- Twisted Forest
+- Twisted Forest [TBA]
