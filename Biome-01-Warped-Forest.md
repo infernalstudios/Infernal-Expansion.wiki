@@ -4,7 +4,7 @@
 What once stood as your typical lush Crimson Forest now stands as a twisted mirror of itself thanks to the Ender Influence of the invasive Endermen that reside there, who have inadvertently driven out all the typical forms of life you'd encounter here. Now, the Fungi are an odd turquoise shade and smell unbearable to the Nether's pig residents. Perhaps this is a glimpse into a similar past form of the End itself?
 
 ## About
-The starting biome of any Nether or Infernal game-mode run, this biome is the perfect starting point for anyone who dares try to conquer the Nether, with no outright hostile lifeforms to be found anywhere. If you're up to the task, you can even attempt to slay a Cerobeetle and earn its wing shell as a lava boat!
+The first biome of any Nether or Infernal game-mode run, this biome is the perfect starting point for anyone who dares try to conquer the Nether, with no outright hostile lifeforms to be found anywhere. If you're up to the task, you can even attempt to slay a Cerobeetle and earn its wing shell as a lava boat!
 
 ### Blocks
 - Warped Nylium
