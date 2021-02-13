@@ -1,3 +1,7 @@
+<h1 align="center">Wiki</h1>
+
+[[Home|Home]]
+
 Biomes
 * [[Glowstone Canyon|Biome-02-Glowstone-Canyon]]
 * [[Basalt Deltas|Biome-03-Basalt-Deltas-(WIP)]]
@@ -9,7 +13,4 @@ Mobs
 * [[Embody|Mob-04-Embody]]
 * [[Basalt Giant|Mob-05-Basalt-Giant]]
 * _[[Cerobeetle|Mob-13-Cerobeetle-(Planned)]]_
-***
-_[[Gamemodes|Gamemodes-(Planned)]]_
-
-[[Credits|Credits-List]]
+<hr>
