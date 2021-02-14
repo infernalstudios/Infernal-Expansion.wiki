@@ -3,6 +3,7 @@
 [[Home|Home]]
 
 Biomes
+* [[Glowstone Canyon|Biome-01-Warped-Forest]]
 * [[Glowstone Canyon|Biome-02-Glowstone-Canyon]]
 * [[Basalt Deltas|Biome-03-Basalt-Deltas-(WIP)]]
 
