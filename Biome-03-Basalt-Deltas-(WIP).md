@@ -25,5 +25,6 @@ The third biome of Nether-start/only run, this here biome is where you'll finall
 - Basalt Giant - Infernal Heart [TBA]
 - Smolt - Volatile Basmolt [TBA]
 - Glaw - Stickiness Effect [TBA]
-### Sub-biome - Delta Jaws [TBA]
+
 ### Sub-biome - Delta Shores
+### Sub-biome - Delta Jaws [TBA]
