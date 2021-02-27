@@ -12,7 +12,7 @@ This biome would generate as tall Crimson trees sprouting out of the lava oceans
 - Crimson Wart
 - Shroomlight - A lightsource block that grows on Wart blocks! Can be crushed with an anvil to make a Squished Shroomlight food item!
 ### Flora
-- Crismon Fungus
+- Crimson Fungus
 - Weeping Vines - Planted from the ground. Can be climbed up like a rope!
 ### Mobs
 - Hoglins - Tough hostile hog-based mob that drops hogchops
@@ -24,4 +24,4 @@ This biome would generate as tall Crimson trees sprouting out of the lava oceans
 - Shroomlight Fungus - 9 can be crafted together to make a whole Shroomlight!
 ### Mobs
 - Shroomloin - A neutral mob that when attacked, shoots small explosive fungal bombs at you and inflicts “Fungal Infection”, which lasts for 10 seconds and is the Nether counterpart to the poison effect. It spawns in the Crimson Forest. Drops its Crimson Helmet, and a Fungal Tumor, used to make a Potion of Infection.
-### Sub-biomes - Crimson Swamp and Magenta Groves,  [TBA]
+### Sub-biomes - Crimson Swamp and Magenta Groves, [TBA]
