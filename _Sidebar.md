@@ -5,7 +5,9 @@
 Biomes
 * [[Warped Forest|Biome-01-Warped-Forest]]
 * [[Glowstone Canyon|Biome-02-Glowstone-Canyon]]
-* [[Basalt Deltas|Biome-03-Basalt-Deltas-(WIP)]]
+* _[[Basalt Deltas|Biome-03-Basalt-Deltas-(WIP)]]_
+* _[[Magma Isles|Biome-04-Magma-Isles]]_
+* _[[Crimson Forest|Biome-05-Crimson-Forest]]_
 
 Mobs
 * [[Voline|Mob-01-Voline]]
@@ -14,4 +16,7 @@ Mobs
 * [[Embody|Mob-04-Embody]]
 * [[Basalt Giant|Mob-05-Basalt-Giant]]
 * _[[Cerobeetle|Mob-13-Cerobeetle-(Planned)]]_
+
+Credits
+* [[Contributor List|Credits-List]]
 <hr>
