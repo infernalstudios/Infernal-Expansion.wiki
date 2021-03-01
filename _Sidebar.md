@@ -10,6 +10,7 @@ Biomes
 * _[[Crimson Forest|Biome-05-Crimson-Forest]]_
 * _[[Frostburnt Cove|Biome-06-Frostburnt-Cove]]_
 * _[[Soul Sand Valley|Biome-07-Soul-Sand-Valley]]_
+* _[[Prospective Biomes|Prospective-Biomes]]_
 
 Mobs
 * [[Voline|Mob-01-Voline]]
