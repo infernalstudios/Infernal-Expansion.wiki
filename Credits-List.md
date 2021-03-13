@@ -3,7 +3,7 @@
 ### Director:
 - Nekomaster1000
 
-### Coders:
+### Developers:
 - BaconKami
 - Merxlc
 - HellionGames
