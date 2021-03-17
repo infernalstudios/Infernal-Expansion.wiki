@@ -8,7 +8,6 @@ Biomes
 * _[[Basalt Deltas|Biome-03-Basalt-Deltas-(WIP)]]_
 * _[[Magma Isles|Biome-04-Magma-Isles]]_
 * _[[Crimson Forest|Biome-05-Crimson-Forest]]_
-* _[[Frostburnt Cove|Biome-06-Frostburnt-Cove]]_
 * _[[Prospective Biomes|Prospective-Biomes]]_
 
 Mobs
