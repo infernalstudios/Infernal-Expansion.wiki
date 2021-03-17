@@ -8,8 +8,7 @@ Biomes
 * _[[Basalt Deltas|Biome-03-Basalt-Deltas-(WIP)]]_
 * _[[Magma Isles|Biome-04-Magma-Isles]]_
 * _[[Crimson Forest|Biome-05-Crimson-Forest]]_
-* _[[Crimson Forest|Biome-06-Crimson-Forest]]_
-* _[[Crimson Forest|Biome-07-Soul-Sand-Valley]]_
+* _[[Soul Sand Valley|Biome-06-Soul-Sand-Valley]]_
 * _[[Prospective Biomes|Prospective-Biomes]]_
 
 Mobs
