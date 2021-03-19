@@ -1,12 +1,12 @@
 # Mobs
-### [Voline](https://github.com/infernalexp/Infernal-Expansion/wiki/Infernal-Mobs/_edit#voline)
-### [Shroomloin](https://github.com/infernalexp/Infernal-Expansion/wiki/Infernal-Mobs/_edit#shroomloin)
-### [Warpbeetle](https://github.com/infernalexp/Infernal-Expansion/wiki/Infernal-Mobs/_edit#warpbeetle)
-### [Embody](https://github.com/infernalexp/Infernal-Expansion/wiki/Infernal-Mobs/_edit#embody)
-### [Basalt Giant](#basalt-giant)
+* [Voline](#voline)
+* [Shroomloin](#shroomloin)
+* [Warpbeetle](#warpbeetle)
+* [Embody](#embody)
+* [Basalt Giant](#basalt-giant)
 <img src="https://media.discordapp.net/attachments/723438791821361162/735569406490443957/New_mouth.png" height="240.0px" align="left">
 
-## [Voline](#voline)
+## Voline
 * Demeanor - Hostile
 * Health points - 10
 * Attack strength - 1
@@ -27,7 +27,7 @@ Voline are a common hostile Nether Waste mob with a ravenous appetite for Magma 
 ---
 <img src="https://media.discordapp.net/attachments/764954649152323614/799881010774278184/ShroomloinRender.png" height="220.0px" align="left">
 
-## [Shroomloin](#shroomloin)
+## Shroomloin
 * Demeanor - Neutral
 * Health points - 10
 * Attack strength - 1
@@ -47,7 +47,7 @@ While they will retaliate on an individual basis if attacked directly, they will
 ---
 <img src="https://media.discordapp.net/attachments/723438791821361162/738845787039072256/warpbeetle_render.png" height="200.0px" align="left">
 
-## [Warpbeetle](#warpbeetle)
+## Warpbeetle
 * Demeanor - Passive
 * Health points - 10
 * Knockback - 1.5
@@ -65,7 +65,7 @@ Warpbeetles are passive Warped Forest mobs that peacefully wander through the gr
 ---
 <img src="https://media.discordapp.net/attachments/764954649152323614/799880209393254420/EmbodyRender.png" height="240.0px" align="left">
 
-## [Embody](#embody)
+## Embody
 * Demeanor - Hostile
 * Health points - 5
 * Attack strength - 4
@@ -83,7 +83,7 @@ Embodies spawn en-mass as they rise from the sand in a half-baked, crumbling bod
 ---
 <img src="https://media.discordapp.net/attachments/764954649152323614/799883328622297108/BasaltGiantRender.png?width=346&height=676" height="380.0px" align="left">
 
-## [Basalt Giant](#basalt-giant)
+## Basalt Giant
 * Demeanor - Neutral
 * Health points - 40
 * Attack strength - 12
