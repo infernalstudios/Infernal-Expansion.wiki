@@ -2,7 +2,8 @@
 ### [Voline](https://github.com/infernalexp/Infernal-Expansion/wiki/Infernal-Mobs/_edit#voline)
 ### [Shroomloin](https://github.com/infernalexp/Infernal-Expansion/wiki/Infernal-Mobs/_edit#shroomloin)
 ### [Warpbeetle](https://github.com/infernalexp/Infernal-Expansion/wiki/Infernal-Mobs/_edit#warpbeetle)
-### [Warpbeetle](https://github.com/infernalexp/Infernal-Expansion/wiki/Infernal-Mobs/_edit#warpbeetle)
+### [Embody](https://github.com/infernalexp/Infernal-Expansion/wiki/Infernal-Mobs/_edit#embody)
+### [Basalt Giant](#basalt-giant)
 <img src="https://media.discordapp.net/attachments/723438791821361162/735569406490443957/New_mouth.png" height="240.0px" align="left">
 
 ## [Voline](#voline)
