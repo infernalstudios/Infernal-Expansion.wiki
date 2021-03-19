@@ -1,1 +1,95 @@
 # Mobs
+<img src="https://media.discordapp.net/attachments/723438791821361162/735569406490443957/New_mouth.png" height="240.0px" align="left">
+
+## Voline
+* Demeanor - Hostile
+* Health points - 10
+* Attack strength - 1
+* Knockback - 1.5
+* Speed - 0.5 (Piglin-tier)
+---
+* Spawn in Groups of - 1-3
+* Will Attack - Players
+* Will be Attacked by - Piglins
+* Scared of - Piglins
+* Tempted by - Magma Cream
+* Drop - Gold Nugget
+### About
+Voline are a common hostile Nether Waste mob with a ravenous appetite for Magma Cream. Holding this item out in front of them will stop them from attacking you, as they'll be fixated on the Cream. As the potion is made of the stuff, they will attack anything that is doused in Fire Resistance potions, prioritizing doing so over ever attacking you. They're small and fast, but can be dealt with relatively easily if you're attentive around them.
+### To be Added
+- Size Variation
+- Taming
+---
+<img src="https://media.discordapp.net/attachments/764954649152323614/799881010774278184/ShroomloinRender.png" height="220.0px" align="left">
+
+## Shroomloin
+* Demeanor - Neutral
+* Health points - 10
+* Attack strength - 1
+* Knockback - 1.5
+* Speed - 0.6
+---
+* Spawn in Groups of - 1-3
+* Will Attack - Those who hurt it or the Crimson Forest
+* Drop - Ascus Bomb
+### About
+Shroomloin are living bipedal fungus monsters found in the Crimson Forest, who exist solely to protect their home from those who dare desecrate it. To accomplish this goal, they shoot Ascus Bombs that explode and produce an Infectious Poison akin to a splash potion, capable of spreading among entities that brush against one another and killing them. Should an entity already be infected, they will opt to melee attack enemies with a body slam instead. 
+
+While they will retaliate on an individual basis if attacked directly, they will swarm you if you dare hurt the forest itself. "Hurting" the forest includes acts such as breaking any of the blocks found within it besides Crimson Nylium and Shroomlights.
+### To Be Added
+- Ascus Bomb Shooting
+- Infection Effect
+---
+<img src="https://media.discordapp.net/attachments/723438791821361162/738845787039072256/warpbeetle_render.png" height="200.0px" align="left">
+
+## Warpbeetle
+* Demeanor - Passive
+* Health points - 10
+* Knockback - 1.5
+* Speed - 0.4
+---
+* Spawn in Groups of - 1
+* Will be Attacked by - Spider
+* Weakness - Bane of Arthopods
+* Tempted by - Crimson Fungus
+* Drop - Warplate [TBA]
+### About
+Warpbeetles are passive Warped Forest mobs that peacefully wander through the groves. Attacking them will force them to teleport away in panic like an Enderman.
+### To be Added
+- Warplate - Allows you to Double Jump
+---
+<img src="https://media.discordapp.net/attachments/764954649152323614/799880209393254420/EmbodyRender.png" height="240.0px" align="left">
+
+## Embody
+* Demeanor - Hostile
+* Health points - 5
+* Attack strength - 4
+* Knockback - 2
+* Speed - 0.3-0.5
+---
+* Feared by - Piglins and Hoglins
+* Will Attack - Players, Skeletons, Piglins
+* Will be Attacked by - Ghasts and Skeletons
+* Drop - Soul Salt Clumps (TBA)
+### About
+Embodies spawn en-mass as they rise from the sand in a half-baked, crumbling body that serves as a temporary vessel, designed with the sole purpose of bringing you down into their "home" with them. Their loose corporeal form makes them easy to take out, as they can be defeated with a single swing from a Stone Sword. Just make sure you're ready to multi-task, as they'll be crawling at you from all angles!
+### To be Added
+- Scaling Soul Sand Vertically
+---
+<img src="https://media.discordapp.net/attachments/764954649152323614/799883328622297108/BasaltGiantRender.png?width=346&height=676" height="380.0px" align="left">
+
+# Basalt Giant
+* Demeanor - Neutral
+* Health points - 40
+* Attack strength - 12
+* Knockback - 2
+* Speed - 0.45
+---
+* Height - 4-6 Blocks tall
+* Spawn in Groups of - 1
+* Will Attack - Those who hurt it or the (TBA) Smolts
+* Drop - Infernal Heart (TBA)
+## About
+Basalt Giants are huge golem-like monsters that roam the Basalt Deltas, protecting them from the invasive Magma Cubes and kicking them back into the Lava Ocean whence they came (if they don't end up killing them first.) They'll deliver a similar fate unto you should you trifle with them or dare hurt their precious Smolts.
+## To Be Added
+Infernal Heart - Lets you build your own Basalt Giant.
