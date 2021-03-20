@@ -1,4 +1,4 @@
-## # Mobs
+# Mobs
 * _**[Release 1](#release-1-mobs)**_
 * [Voline](#voline)
 * [Shroomloin](#shroomloin)
@@ -7,15 +7,15 @@
 * [Basalt Giant](#basalt-giant)
 * _**[Release 2](#release-2-mobs)**_
 # Release 1 Mobs
+
 <img src="https://media.discordapp.net/attachments/723438791821361162/735569406490443957/New_mouth.png" height="240.0px" align="left">
 
-## Voline
+# Voline
 * Demeanor - Hostile
 * Health points - 10
 * Attack strength - 1
 * Knockback - 1.5
 * Speed - 0.5 (Piglin-tier)
----
 * Spawn in Groups of - 1-3
 * Will Attack - Players
 * Will be Attacked by - Piglins
@@ -25,18 +25,16 @@
 ### About
 Voline are a common hostile Nether Waste mob with a ravenous appetite for Magma Cream. Holding this item out in front of them will stop them from attacking you, as they'll be fixated on the Cream. As the potion is made of the stuff, they will attack anything that is doused in Fire Resistance potions, prioritizing doing so over ever attacking you. They're small and fast, but can be dealt with relatively easily if you're attentive around them.
 ### To be Added
-- Size Variation
-- Taming
+...
 ---
 <img src="https://media.discordapp.net/attachments/764954649152323614/799881010774278184/ShroomloinRender.png" height="220.0px" align="left">
 
-## Shroomloin
+# Shroomloin
 * Demeanor - Neutral
 * Health points - 10
 * Attack strength - 1
 * Knockback - 1.5
 * Speed - 0.6
----
 * Spawn in Groups of - 1-3
 * Will Attack - Those who hurt it or the Crimson Forest
 * Drop - Ascus Bomb
@@ -48,14 +46,13 @@ While they will retaliate on an individual basis if attacked directly, they will
 - Ascus Bomb Shooting
 - Infection Effect
 ---
-<img src="https://media.discordapp.net/attachments/723438791821361162/738845787039072256/warpbeetle_render.png" height="200.0px" align="left">
+<img src="https://media.discordapp.net/attachments/723438791821361162/738845787039072256/warpbeetle_render.png" height="200.0px" align="center">
 
-## Warpbeetle
+# Warpbeetle
 * Demeanor - Passive
 * Health points - 10
 * Knockback - 1.5
 * Speed - 0.4
----
 * Spawn in Groups of - 1
 * Will be Attacked by - Spider
 * Weakness - Bane of Arthopods
@@ -68,13 +65,12 @@ Warpbeetles are passive Warped Forest mobs that peacefully wander through the gr
 ---
 <img src="https://media.discordapp.net/attachments/764954649152323614/799880209393254420/EmbodyRender.png" height="240.0px" align="left">
 
-## Embody
+# Embody
 * Demeanor - Hostile
 * Health points - 5
 * Attack strength - 4
 * Knockback - 2
 * Speed - 0.3-0.5
----
 * Feared by - Piglins and Hoglins
 * Will Attack - Players, Skeletons, Piglins
 * Will be Attacked by - Ghasts and Skeletons
@@ -86,13 +82,12 @@ Embodies spawn en-mass as they rise from the sand in a half-baked, crumbling bod
 ---
 <img src="https://media.discordapp.net/attachments/764954649152323614/799883328622297108/BasaltGiantRender.png?width=346&height=676" height="380.0px" align="left">
 
-## Basalt Giant
+# Basalt Giant
 * Demeanor - Neutral
 * Health points - 40
 * Attack strength - 12
 * Knockback - 2
 * Speed - 0.45
----
 * Height - 4-6 Blocks tall
 * Spawn in Groups of - 1
 * Will Attack - Those who hurt it or the (TBA) Smolts
@@ -105,13 +100,12 @@ Infernal Heart - Lets you build your own Basalt Giant.
 # Release 2 Mobs
 <img src="https://cdn.discordapp.com/attachments/721873849628491808/822634675477544970/unknown.png" height="270.0px" align="left">
 
-## Glowsquito
+# Glowsquito
 * Demeanor - Neutral
 * Health points - 10
 * Attack strength - 1
 * Knockback - 1.5
 * Speed - 0.6
----
 * Will Attack - anything that has the luminous effect
 * Will be Attacked by - 
 * Scared of - 
@@ -124,19 +118,17 @@ Glowsquitos are a common neutral glowstone canyon mob
 ---
 <img src="https://cdn.discordapp.com/attachments/721873849628491808/822638333909008444/unknown.png" height="250.0px" align="left">
 
-
-## Blindsight
+# Blindsight
 * Demeanor - 
 * Health points - 16
 * Attack strength - 3
 * Knockback - 1.5
 * Speed - 0.9
----
-* Will Attack - Glowsquitos??
+* Will Attack - Glowsquitos
 * Will be Attacked by - 
 * Scared of - 
 * Tempted by - 
-* Drop - Blindsight Tingue
+* Drop - Blindsight Tongue
 ### About
 description here
 ### To be Added
@@ -144,14 +136,12 @@ description here
 ---
 <img src="https://cdn.discordapp.com/attachments/723438791821361162/765276745267019836/unknown.png" height="320.0px" align="left">
 
-
 ## Skeleton Piglin
-* Demeanor - Passive?
+* Demeanor - Passive
 * Health points - 20
 * Attack strength - 
 * Knockback - 
 * Speed - 0.5
----
 * Will Attack - 
 * Will be Attacked by - 
 * Scared of - 
@@ -161,4 +151,3 @@ description here
 description here
 ### To be Added
 - 
----
