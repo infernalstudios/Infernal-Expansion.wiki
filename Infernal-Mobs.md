@@ -8,9 +8,8 @@
 * _**[Release 2](#release-2-mobs)**_
 # Release 1 Mobs
 
-<p align="right" width="220.0px">
-  <img src="https://media.discordapp.net/attachments/723438791821361162/735569406490443957/New_mouth.png" width="220.0px">
-</p>
+
+<img src="https://media.discordapp.net/attachments/723438791821361162/735569406490443957/New_mouth.png" width="220.0px" align="right">
 
 # Voline
 * Demeanor - Hostile
@@ -32,9 +31,8 @@ Voline are a common hostile Nether Waste mob with a ravenous appetite for Magma 
 To Be Written.
 
 ---
-<p align="right" width="280.0px">
-  <img src="https://media.discordapp.net/attachments/764954649152323614/799881010774278184/ShroomloinRender.png" width="280.0px">
-</p>
+
+<img src="https://media.discordapp.net/attachments/764954649152323614/799881010774278184/ShroomloinRender.png" width="280.0px" align="right">
 
 # Shroomloin
 * Demeanor - Neutral
@@ -53,9 +51,8 @@ While they will retaliate on an individual basis if attacked directly, they will
 - Ascus Bomb Shooting
 - Infection Effect
 ---
-<p align="right" width="280.0px">
-  <img src="https://media.discordapp.net/attachments/723438791821361162/738845787039072256/warpbeetle_render.png" width="280.0px">
-</p>
+
+<img src="https://media.discordapp.net/attachments/723438791821361162/738845787039072256/warpbeetle_render.png" width="280.0px" align="right">
 
 # Warpbeetle
 * Demeanor - Passive
@@ -74,9 +71,8 @@ Warpbeetles are passive Warped Forest mobs that peacefully wander through the gr
 
 ---
 
-<p align="right" width="280.0px">
-  <img src="https://media.discordapp.net/attachments/764954649152323614/799880209393254420/EmbodyRender.png" width="280.0px">
-</p>
+
+<img src="https://media.discordapp.net/attachments/764954649152323614/799880209393254420/EmbodyRender.png" width="280.0px" align="right">
 
 # Embody
 * Demeanor - Hostile
@@ -96,9 +92,8 @@ Embodies spawn en-mass as they rise from the sand in a half-baked, crumbling bod
 
 ---
 
-<p align="right" width="300.0px">
-  <img src="https://media.discordapp.net/attachments/764954649152323614/799883328622297108/BasaltGiantRender.png" width="300.0px">
-</p>
+
+<img src="https://media.discordapp.net/attachments/764954649152323614/799883328622297108/BasaltGiantRender.png" width="300.0px" align="right">
 
 # Basalt Giant
 * Demeanor - Neutral
@@ -121,9 +116,8 @@ Infernal Heart - Lets you build your own Basalt Giant.
 
 # Release 2 Mobs
 
-<p align="right" width="260.0px">
-  <img src="https://cdn.discordapp.com/attachments/721873849628491808/822634675477544970/unknown.png" width="260.0px">
-</p>
+
+<img src="https://cdn.discordapp.com/attachments/721873849628491808/822634675477544970/unknown.png" width="260.0px" align="right">
 
 # Glowsquito
 * Demeanor - Neutral
@@ -142,9 +136,8 @@ Glowsquitos are a common neutral Glowstone Canyon mob. Breedable with Shroomligh
 
 ---
 
-<p align="right" width="220.0px">
-  <img src="https://cdn.discordapp.com/attachments/721873849628491808/822638333909008444/unknown.png" width="220.0px">
-</p>
+
+<img src="https://cdn.discordapp.com/attachments/721873849628491808/822638333909008444/unknown.png" width="220.0px" align="right">
 
 # Blindsight
 * Demeanor - 
@@ -163,9 +156,8 @@ Camouflage mob that blends in with Blackstone to catch Glowsquitos off-guard.
 
 ---
 
-<p align="right" width="180.0px">
-  <img src="https://cdn.discordapp.com/attachments/723438791821361162/765276745267019836/unknown.png" width="180.0px">
-</p>
+
+<img src="https://cdn.discordapp.com/attachments/723438791821361162/765276745267019836/unknown.png" width="180.0px" align="right">
 
 ## Skeleton Piglin
 * Demeanor - Passive
