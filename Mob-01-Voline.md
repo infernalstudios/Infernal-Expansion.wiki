@@ -15,6 +15,9 @@
 * Drop - Gold Nugget
 ## About
 Voline are a common hostile Nether Waste mob with a ravenous appetite for Magma Cream. Holding this item out in front of them will stop them from attacking you, as they'll be fixated on the Cream. As the potion is made of the stuff, they will attack anything that is doused in Fire Resistance potions, prioritizing doing so over ever attacking you. They're small and fast, but can be dealt with relatively easily if you're attentive around them.
+
+If you're looking for the eating loot table format, it's [[here|Voline-Eat-Loot-Table-Format]]
+
 ### To be Added
 - Size Variation
 - Taming
