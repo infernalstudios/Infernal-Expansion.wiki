@@ -96,8 +96,8 @@ Embodies spawn en-mass as they rise from the sand in a half-baked, crumbling bod
 
 ---
 
-<p align="left" width="220.0px">
-  <img src="https://media.discordapp.net/attachments/764954649152323614/799883328622297108/BasaltGiantRender.png" width="220.0px">
+<p align="left" width="300.0px">
+  <img src="https://media.discordapp.net/attachments/764954649152323614/799883328622297108/BasaltGiantRender.png" width="300.0px">
 </p>
 
 # Basalt Giant
@@ -121,8 +121,8 @@ Infernal Heart - Lets you build your own Basalt Giant.
 
 # Release 2 Mobs
 
-<p align="left" width="220.0px">
-  <img src="https://cdn.discordapp.com/attachments/721873849628491808/822634675477544970/unknown.png" width="220.0px">
+<p align="left" width="260.0px">
+  <img src="https://cdn.discordapp.com/attachments/721873849628491808/822634675477544970/unknown.png" width="260.0px">
 </p>
 
 # Glowsquito
@@ -163,8 +163,8 @@ Camouflage mob that blends in with Blackstone to catch Glowsquitos off-guard.
 
 ---
 
-<p align="left" width="220.0px">
-  <img src="https://cdn.discordapp.com/attachments/723438791821361162/765276745267019836/unknown.png" width="220.0px">
+<p align="left" width="180.0px">
+  <img src="https://cdn.discordapp.com/attachments/723438791821361162/765276745267019836/unknown.png" width="180.0px">
 </p>
 
 ## Skeleton Piglin
