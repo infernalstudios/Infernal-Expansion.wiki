@@ -1,4 +1,4 @@
-# Mobs
+## # Mobs
 * _**[Release 1](#release-1-mobs)**_
 * [Voline](#voline)
 * [Shroomloin](#shroomloin)
@@ -103,21 +103,62 @@ Basalt Giants are huge golem-like monsters that roam the Basalt Deltas, protecti
 Infernal Heart - Lets you build your own Basalt Giant.
 ---
 # Release 2 Mobs
-<img src="https://cdn.discordapp.com/attachments/721873849628491808/822634675477544970/unknown.png" height="380.0px" align="left">
+<img src="https://cdn.discordapp.com/attachments/721873849628491808/822634675477544970/unknown.png" height="270.0px" align="left">
 
 ## Glowsquito
-* Demeanor - neutral
+* Demeanor - Neutral
 * Health points - 10
 * Attack strength - 1
 * Knockback - 1.5
 * Speed - 0.6
 ---
 * Will Attack - anything that has the luminous effect
-* Will be Attacked by - Piglins
-* Scared of - Piglins
-* Tempted by - Magma Cream
-* Drop - 
+* Will be Attacked by - 
+* Scared of - 
+* Tempted by - 
+* Drop - Glowcoke
 ### About
 Glowsquitos are a common neutral glowstone canyon mob 
 ### To be Added
 - Taming
+---
+<img src="https://cdn.discordapp.com/attachments/721873849628491808/822638333909008444/unknown.png" height="250.0px" align="left">
+
+
+## Blindsight
+* Demeanor - 
+* Health points - 16
+* Attack strength - 3
+* Knockback - 1.5
+* Speed - 0.9
+---
+* Will Attack - Glowsquitos??
+* Will be Attacked by - 
+* Scared of - 
+* Tempted by - 
+* Drop - Blindsight Tingue
+### About
+description here
+### To be Added
+- 
+---
+<img src="https://cdn.discordapp.com/attachments/723438791821361162/765276745267019836/unknown.png" height="320.0px" align="left">
+
+
+## Skeleton Piglin
+* Demeanor - Passive?
+* Health points - 20
+* Attack strength - 
+* Knockback - 
+* Speed - 0.5
+---
+* Will Attack - 
+* Will be Attacked by - 
+* Scared of - 
+* Tempted by - 
+* Drop - Bones
+### About
+description here
+### To be Added
+- 
+---
