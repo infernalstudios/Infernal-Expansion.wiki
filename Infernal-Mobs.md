@@ -8,11 +8,13 @@
 * _**[Release 2](#release-2-mobs)**_
 # Release 1 Mobs
 
-<img src="https://media.discordapp.net/attachments/723438791821361162/735569406490443957/New_mouth.png" height="240.0px" align="left">
+<p align="left" width="220.0px">
+  <img src="https://media.discordapp.net/attachments/723438791821361162/735569406490443957/New_mouth.png" width="220.0px">
+</p>
 
 # Voline
 * Demeanor - Hostile
-* Health points - 10
+* Health points - 15
 * Attack strength - 1
 * Knockback - 1.5
 * Speed - 0.5 (Piglin-tier)
@@ -22,12 +24,17 @@
 * Scared of - Piglins
 * Tempted by - Magma Cream
 * Drop - Gold Nugget
+
 ### About
 Voline are a common hostile Nether Waste mob with a ravenous appetite for Magma Cream. Holding this item out in front of them will stop them from attacking you, as they'll be fixated on the Cream. As the potion is made of the stuff, they will attack anything that is doused in Fire Resistance potions, prioritizing doing so over ever attacking you. They're small and fast, but can be dealt with relatively easily if you're attentive around them.
-### To be Added
-...
+
+### Incapacitating and Gold Conversion
+To Be Written.
+
 ---
-<img src="https://media.discordapp.net/attachments/764954649152323614/799881010774278184/ShroomloinRender.png" height="220.0px" align="left">
+<p align="left" width="280.0px">
+  <img src="https://media.discordapp.net/attachments/764954649152323614/799881010774278184/ShroomloinRender.png" width="280.0px">
+</p>
 
 # Shroomloin
 * Demeanor - Neutral
@@ -46,7 +53,9 @@ While they will retaliate on an individual basis if attacked directly, they will
 - Ascus Bomb Shooting
 - Infection Effect
 ---
-<img src="https://media.discordapp.net/attachments/723438791821361162/738845787039072256/warpbeetle_render.png" height="200.0px" align="center">
+<p align="left" width="280.0px">
+  <img src="https://media.discordapp.net/attachments/723438791821361162/738845787039072256/warpbeetle_render.png" width="280.0px">
+</p>
 
 # Warpbeetle
 * Demeanor - Passive
@@ -62,12 +71,16 @@ While they will retaliate on an individual basis if attacked directly, they will
 Warpbeetles are passive Warped Forest mobs that peacefully wander through the groves. Attacking them will force them to teleport away in panic like an Enderman.
 ### To be Added
 - Warplate - Allows you to Double Jump
+
 ---
-<img src="https://media.discordapp.net/attachments/764954649152323614/799880209393254420/EmbodyRender.png" height="240.0px" align="left">
+
+<p align="left" width="280.0px">
+  <img src="https://media.discordapp.net/attachments/764954649152323614/799880209393254420/EmbodyRender.png" width="280.0px">
+</p>
 
 # Embody
 * Demeanor - Hostile
-* Health points - 5
+* Health points - 15
 * Attack strength - 4
 * Knockback - 2
 * Speed - 0.3-0.5
@@ -79,8 +92,13 @@ Warpbeetles are passive Warped Forest mobs that peacefully wander through the gr
 Embodies spawn en-mass as they rise from the sand in a half-baked, crumbling body that serves as a temporary vessel, designed with the sole purpose of bringing you down into their "home" with them. Their loose corporeal form makes them easy to take out, as they can be defeated with a single swing from a Stone Sword. Just make sure you're ready to multi-task, as they'll be crawling at you from all angles!
 ### To be Added
 - Scaling Soul Sand Vertically
+- Charon buffing
+
 ---
-<img src="https://media.discordapp.net/attachments/764954649152323614/799883328622297108/BasaltGiantRender.png?width=346&height=676" height="380.0px" align="left">
+
+<p align="left" width="220.0px">
+  <img src="https://media.discordapp.net/attachments/764954649152323614/799883328622297108/BasaltGiantRender.png" width="220.0px">
+</p>
 
 # Basalt Giant
 * Demeanor - Neutral
@@ -92,13 +110,20 @@ Embodies spawn en-mass as they rise from the sand in a half-baked, crumbling bod
 * Spawn in Groups of - 1
 * Will Attack - Those who hurt it or the (TBA) Smolts
 * Drop - Infernal Heart (TBA)
+
 ### About
 Basalt Giants are huge golem-like monsters that roam the Basalt Deltas, protecting them from the invasive Magma Cubes and kicking them back into the Lava Ocean whence they came (if they don't end up killing them first.) They'll deliver a similar fate unto you should you trifle with them or dare hurt their precious Smolts.
+
 ### To Be Added
 Infernal Heart - Lets you build your own Basalt Giant.
+
 ---
+
 # Release 2 Mobs
-<img src="https://cdn.discordapp.com/attachments/721873849628491808/822634675477544970/unknown.png" height="270.0px" align="left">
+
+<p align="left" width="220.0px">
+  <img src="https://cdn.discordapp.com/attachments/721873849628491808/822634675477544970/unknown.png" width="220.0px">
+</p>
 
 # Glowsquito
 * Demeanor - Neutral
@@ -111,12 +136,15 @@ Infernal Heart - Lets you build your own Basalt Giant.
 * Scared of - 
 * Tempted by - 
 * Drop - Glowcoke
+
 ### About
-Glowsquitos are a common neutral glowstone canyon mob 
-### To be Added
-- Taming
+Glowsquitos are a common neutral Glowstone Canyon mob. Breedable with Shroomlight Tears, the babies have Shroomlight-coloration on their stomachs and eyes when brought under light.
+
 ---
-<img src="https://cdn.discordapp.com/attachments/721873849628491808/822638333909008444/unknown.png" height="250.0px" align="left">
+
+<p align="left" width="220.0px">
+  <img src="https://cdn.discordapp.com/attachments/721873849628491808/822638333909008444/unknown.png" width="220.0px">
+</p>
 
 # Blindsight
 * Demeanor - 
@@ -129,12 +157,15 @@ Glowsquitos are a common neutral glowstone canyon mob
 * Scared of - 
 * Tempted by - 
 * Drop - Blindsight Tongue
+
 ### About
-description here
-### To be Added
-- 
+Camouflage mob that blends in with Blackstone to catch Glowsquitos off-guard.
+
 ---
-<img src="https://cdn.discordapp.com/attachments/723438791821361162/765276745267019836/unknown.png" height="320.0px" align="left">
+
+<p align="left" width="220.0px">
+  <img src="https://cdn.discordapp.com/attachments/723438791821361162/765276745267019836/unknown.png" width="220.0px">
+</p>
 
 ## Skeleton Piglin
 * Demeanor - Passive
@@ -147,7 +178,10 @@ description here
 * Scared of - 
 * Tempted by - 
 * Drop - Bones
+
 ### About
-description here
+Piglin Archaeologists who got buried in the sand.
+
 ### To be Added
-- 
+- Turned Hostile by Charon
+
