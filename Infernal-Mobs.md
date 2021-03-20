@@ -1,9 +1,12 @@
 # Mobs
+* _**[Release 1](#release-1-mobs)**_
 * [Voline](#voline)
 * [Shroomloin](#shroomloin)
 * [Warpbeetle](#warpbeetle)
 * [Embody](#embody)
 * [Basalt Giant](#basalt-giant)
+* _**[Release 2](#release-2-mobs)**_
+# Release 1 Mobs
 <img src="https://media.discordapp.net/attachments/723438791821361162/735569406490443957/New_mouth.png" height="240.0px" align="left">
 
 ## Voline
@@ -98,3 +101,23 @@ Embodies spawn en-mass as they rise from the sand in a half-baked, crumbling bod
 Basalt Giants are huge golem-like monsters that roam the Basalt Deltas, protecting them from the invasive Magma Cubes and kicking them back into the Lava Ocean whence they came (if they don't end up killing them first.) They'll deliver a similar fate unto you should you trifle with them or dare hurt their precious Smolts.
 ### To Be Added
 Infernal Heart - Lets you build your own Basalt Giant.
+---
+# Release 2 Mobs
+<img src="https://cdn.discordapp.com/attachments/721873849628491808/822634675477544970/unknown.png" height="380.0px" align="left">
+
+## Glowsquito
+* Demeanor - neutral
+* Health points - 10
+* Attack strength - 1
+* Knockback - 1.5
+* Speed - 0.6
+---
+* Will Attack - anything that has the luminous effect
+* Will be Attacked by - Piglins
+* Scared of - Piglins
+* Tempted by - Magma Cream
+* Drop - 
+### About
+Glowsquitos are a common neutral glowstone canyon mob 
+### To be Added
+- Taming
