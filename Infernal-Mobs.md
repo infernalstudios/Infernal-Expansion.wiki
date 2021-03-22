@@ -132,7 +132,8 @@ Infernal Heart - Lets you build your own Basalt Giant.
 * Drop - Glowcoke
 
 ### About
-Glowsquitos are a common neutral Glowstone Canyon mob. Breedable with Shroomlight Tears, the babies have Shroomlight-coloration on their stomachs and eyes when brought under light.
+A horrible pest straight from the Glowstone Canyons, this neutral mob just loves sucking the dust out of Glowstone, turning it to Dimstone and
+eventually to Dullstone. They also have a fascination with Shroomlight juice, which you can breed them with. Baby 'Squitos have Shroomlight-coloration on their stomachs and eyes when brought under light because of this. If you want to eradicate them, then come prepared, because attacking just one could result in you being surrounded by a whole pack.
 
 ---
 
@@ -152,7 +153,8 @@ Glowsquitos are a common neutral Glowstone Canyon mob. Breedable with Shroomligh
 * Drop - Blindsight Tongue
 
 ### About
-Camouflage mob that blends in with Blackstone to catch Glowsquitos off-guard.
+A Blackstone-looking oddity of the Glowstone Canyons, the Blindsight is a neutral mob that uses its appearance and the Glowstone on its
+body to lure in Glowsquitos before using its strong legs and tongue to jump and snatch them right out of the air. If you try to attack one, it won't be scared to defend itself. Should you manage to kill a Blindsight, you will get a Blindsight Tongue, which can be made into stew and eaten for 30 seconds of Jump Boost, or crafted into a Whip that can keep enemies at bay.
 
 ---
 
@@ -172,8 +174,7 @@ Camouflage mob that blends in with Blackstone to catch Glowsquitos off-guard.
 * Drop - Bones
 
 ### About
-Piglin Archaeologists who got buried in the sand.
+Piglin Archaeologists who got buried in the sand. Although frightening on the surface, they are passive mobs who have lost all semblance of identity, wandering the deserts of the Nether vapidly.
 
 ### To be Added
 - Turned Hostile by Charon
-
