@@ -140,7 +140,7 @@ eventually to Dullstone. They also have a fascination with Shroomlight juice, wh
 
 <img src="https://cdn.discordapp.com/attachments/721873849628491808/822638333909008444/unknown.png" width="220.0px" align="right">
 
-# Blindsight
+## Blindsight
 * Demeanor - 
 * Health points - 16
 * Attack strength - 3
@@ -178,3 +178,77 @@ Piglin Archaeologists who got buried in the sand. Although frightening on the su
 
 ### To be Added
 - Turned Hostile by Charon
+
+---
+
+
+<img src="https://cdn.discordapp.com/attachments/723438791821361162/824041952277692437/Goodsilk_Redesign.png" width="300.0px" align="right">
+
+## Glowsilk Moth
+* Demeanor - 
+* Health points - 
+* Attack strength - 
+* Knockback - 
+* Speed - 
+* Will Attack - 
+* Will be Attacked by - 
+* Scared of - 
+* Tempted by - 
+* Drop - 
+
+### 
+Boasting one of the prettiest designs in the mod, the Glowsilk Moth is the key ingredient in unlocking the power of the Luminous effect via its drop, Moth Dust! Its cocoons can also be found deep underground. When harvested, its titular Glowsilk can be used to create a new type of bow that shoots arrows that leave a path of light in their wake, inflicting Luminous on their hit targets!
+
+### 
+- 
+
+---
+
+
+<img src="https://cdn.discordapp.com/attachments/788243004996714517/823659928500830269/Blackstone_Dwarf_Flinging.png" width="250.0px" align="right">
+
+## Blackstone Dwarf
+* Demeanor - 
+* Health points - 
+* Attack strength - 
+* Knockback - 
+* Speed - 
+* Will Attack - 
+* Will be Attacked by - 
+* Scared of - 
+* Tempted by - 
+* Drop - 
+
+### 
+Dazzled by the power of the ancient and mysterious Basalt Giants, the Piglins set out to create a facsimile of their own using the magical power of gold infused with a strange fruit from another dimension, and their favourite black stone found in abundance in the Basalt Deltas and Glowstone Canyons... The result was the Blackstone Dwarf! 
+
+Unfortunately, they had given life to monsters - The Dwarfs killed their creators and destroyed their homes, leaving nothing but ruins even more desolate than the already decimated Bastion Remnants. Now, they wander the Glowstone Canyons whence their material came, and if they can find one, wander to nearby Basalt Deltas to feel at home with their Basalt brethren, sometimes shedding their Piglin-resembling ears and snout to fit further in.
+
+### 
+- 
+
+---
+ # Release 3 Mobs
+
+
+
+<img src="https://cdn.discordapp.com/attachments/718708843206672435/802716741745901588/unknown.png" width="180.0px" align="right">
+
+## Glaw
+* Demeanor - 
+* Health points - 
+* Attack strength - 
+* Knockback - 
+* Speed - 
+* Will Attack - 
+* Will be Attacked by - 
+* Scared of - 
+* Tempted by - 
+* Drop - 
+
+### 
+A very unique and useful creature, the Glaw hangs from the ceiling in the Basalt Deltas by it's thick claws! If you right click it, it will light up, setting off a chain reaction and lighting up any other Glaws in a nearby 25 block radius. If punched off wherever it's perched, the Glaw can be placed elsewhere and used as a decorative item like a lantern!
+When sheared, this cute little creature can also have its shell placed as a block as can its exposed body. Two 'Bare Glaws' can also be used to make the Climbing Claw, a supremely useful item that will allow you to scale the sides of blocks! It can be enchanted to let you move even faster with them, too!
+
+### 
+- 
