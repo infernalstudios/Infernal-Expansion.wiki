@@ -252,3 +252,87 @@ When sheared, this cute little creature can also have its shell placed as a bloc
 
 ### 
 - 
+ 
+---
+
+<img src="https://cdn.discordapp.com/attachments/723438791821361162/802976935171850310/unknown.png" width="300.0px" align="right">
+
+## Smolt
+* Demeanor -
+* Health points -
+* Attack strength -
+* Knockback -
+* Speed -
+* Will Attack -
+* Will be Attacked by -
+* Scared of -
+* Tempted by -
+* Drop -
+
+###
+A magmatic gastropod that crawls along the pillars of the Basalt Deltas harmlessly... Until
+you mess with it! When provoked, it creates a massive explosion that'll wipe out anything in
+the vicinity... Except for itself! Resilient little bugger. Should you dampen its mood with a
+water bottle, it'll turn into a Basmolt, an item that can be picked up, carried around, and
+thrown as a portable explosive! It can also be attached to arrows to create explosive arrows!
+
+###
+-
+
+---
+# Release 4 Mobs
+
+
+<img src="https://cdn.discordapp.com/attachments/723438791821361162/740236556446466048/CerobeetleWarp.png" width="340.0px" align="right">
+
+## Cerobeetle
+* Demeanor - 
+* Health points - 
+* Attack strength - 
+* Knockback - 
+* Speed - 
+* Will Attack - 
+* Will be Attacked by - 
+* Scared of - 
+* Tempted by - 
+* Drop - 
+
+### 
+Meet the Warpbeetle's big brother! An absolute beast of a mob, the Cerobeetle is
+not as docile as its smaller counterpart, as it will actively fight back against enemies using its
+massive horn should they trifle with it (That goes for you, too.) They can be ridden and flown
+upon for limited amounts of time to cross large chasms and lava lakes!
+
+### 
+-
+
+---
+# Release 5 Mobs
+
+
+<img src="https://cdn.discordapp.com/attachments/734237160764473455/805732554166632468/Drencher2.png" width="370.0px" align="right">
+
+## Drencher
+* Demeanor - 
+* Health points - 
+* Attack strength - 
+* Knockback - 
+* Speed - 
+* Will Attack - 
+* Will be Attacked by - 
+* Scared of - 
+* Tempted by - 
+* Drop - 
+
+### 
+White, skeleton-like fish that reside in lava lakes and oceans. If they spot a Strider, they'll
+jump and dive like a dolphin as they approach their prey before latching onto the Strider's
+thick legs, causing it Slowness. At this point, the only way to dislodge the critter is to do it by
+hand or by blade. They will also stand upright on shore when idle, imitating Quartz
+speleothems. Upon being startled, they jump back into lava and swim away quickly. Killing a
+Drencher will yield its Drencher's Eye, a unique potion ingredient for making Potions of Lava
+Sight.
+
+
+### 
+-
