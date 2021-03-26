@@ -12,12 +12,16 @@
 - Nekomaster
 - Reetam
 - SwanX1
+- LudoCrypt
 
 ### Main Artists:
 - Nekomaster1000
 - Sheddmer/Mocha
 - GLaDOS Edition
 - BaconKami
+
+### Main Composers:
+- LudoCrypt
 
 ### Special Thanks:
 - JonahFuses
