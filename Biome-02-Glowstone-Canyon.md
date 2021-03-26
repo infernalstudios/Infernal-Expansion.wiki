@@ -32,5 +32,5 @@ Still, if you can surpass those problems, the place offers tons of wonderful bui
 - Glowdust Pillars [TBA]
 - "Heaven" Portal Frames [TBA]
 ### Ambience
-- LudoCrypt - Spindle as Ambient Music
+- [LudoCrypt - Spindle](https://ludocrypt.bandcamp.com/track/spindle) as Ambient Music
 - Lots of ambient drums, plucks, and heavenly synths as ambient sounds
