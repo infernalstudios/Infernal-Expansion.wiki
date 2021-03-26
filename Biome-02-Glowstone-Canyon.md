@@ -31,3 +31,6 @@ Still, if you can surpass those problems, the place offers tons of wonderful bui
 - Ravines
 - Glowdust Pillars [TBA]
 - "Heaven" Portal Frames [TBA]
+### Ambience
+- LudoCrypt - Spindle as Ambient Music
+- Lots of ambient drums, plucks, and heavenly synths as ambient sounds
