@@ -86,6 +86,7 @@
 - Initial Textures: Nekomaster
 - Revised Textures: Sheddmer, Baconkami
 - Additional Textures: Nekomaster
+- Sounds & Music: LudoCrypt
 
 # Paintings
 - Two Pyrno: LazTheArtist
