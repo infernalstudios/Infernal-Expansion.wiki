@@ -12,12 +12,7 @@ Biomes
 * _[[Prospective Biomes|Prospective-Biomes]]_
 
 Mobs
-* [[Voline|Mob-01-Voline]]
-* [[Shroomloin|Mob-02-Shroomloin]]
-* [[Warpbeetle|Mob-03-Warpbeetle]]
-* [[Embody|Mob-04-Embody]]
-* [[Basalt Giant|Mob-05-Basalt-Giant]]
-* _[[Cerobeetle|Mob-13-Cerobeetle-(Planned)]]_
+* [[Infernal Mobs|Mob-01-Voline]]
 
 Credits
 * [[Contributor List|Credits-List]]
