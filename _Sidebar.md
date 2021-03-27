@@ -12,7 +12,7 @@ Biomes
 * _[[Prospective Biomes|Prospective-Biomes]]_
 
 Mobs
-* [[Infernal Mobs|Infernal-Mobs]]
+* _[[Infernal Mobs|Infernal-Mobs]]_
 
 Other
 * _[[Planned Gamemodes|Gamemodes-(Planned)]]_
