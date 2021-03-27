@@ -14,6 +14,9 @@ Biomes
 Mobs
 * [[Infernal Mobs|Infernal-Mobs]]
 
+Other
+* _[[Planned Gamemodes|Gamemodes-(Planned)]]_
+
 Credits
 * [[Contributor List|Credits-List]]
 <hr>
