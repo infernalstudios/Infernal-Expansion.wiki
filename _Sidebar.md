@@ -12,7 +12,7 @@ Biomes
 * _[[Prospective Biomes|Prospective-Biomes]]_
 
 Mobs
-* [[Infernal Mobs|Mob-01-Voline]]
+* [[Infernal Mobs|Infernal-Mobs]]
 
 Credits
 * [[Contributor List|Credits-List]]
