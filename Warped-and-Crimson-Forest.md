@@ -44,6 +44,6 @@ Piglins and Hoglins have a great dynamic and create an interesting ecosystem wit
 - Shroomlight Fungus – Grows from Shroomlight (hanging in normal biomes, but upright in Warped Forests.) 9 can be crafted together to make a whole Shroomlight!
 
 ### Mobs
-- **Shroomloin** – A neutral mob that when attacked shoots small explosive fungal bombs at you and inflicts “Fungal Infection”, which lasts for 10 seconds and is the Nether counterpart to the poison effect. It spawns in the Crimson Forest. Drops its Crimson Helmet, and a Fungal Tumor, used to make a Potion of Infection.
+- **[Shroomloin](https://github.com/infernalexp/Infernal-Expansion/wiki/Infernal-Mobs#shroomloin)** – A neutral mob that when attacked shoots small explosive fungal bombs at you and inflicts “Fungal Infection”, which lasts for 10 seconds and is the Nether counterpart to the poison effect. It spawns in the Crimson Forest. Drops its Crimson Helmet, and a Fungal Tumor, used to make a Potion of Infection.
 
-- **Warpbeetle** – Ambient little bugs brought in by the Endermen to deal with Endermites for them. They can be leashed around!
+- **[Warpbeetle](https://github.com/infernalexp/Infernal-Expansion/wiki/Infernal-Mobs#warpbeetle)** – Ambient little bugs brought in by the Endermen to deal with Endermites for them. They can be leashed around!
