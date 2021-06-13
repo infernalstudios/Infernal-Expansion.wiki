@@ -202,7 +202,8 @@ Dazzled by the power of the ancient and mysterious Basalt Giants, the Piglins se
 Unfortunately, they had given life to monsters - The Dwarfs killed their creators and destroyed their homes, leaving nothing but ruins even more desolate than the already decimated Bastion Remnants. Now, they wander the Glowstone Canyons whence their material came, and if they can find one, wander to nearby Basalt Deltas to feel at home with their Basalt brethren, sometimes shedding their Piglin-resembling ears and snout to fit further in.
 
 ### To Be Added
-Buildable Blackstone Dwarves.
+- Buildable Blackstone Dwarves.
+
 ---
  # Release 4 Mobs
 <img src="https://cdn.discordapp.com/attachments/760887679054774292/853461982782947358/smolt.png" width="300.0px" align="right">
