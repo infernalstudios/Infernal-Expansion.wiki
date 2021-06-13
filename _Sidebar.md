@@ -3,7 +3,7 @@
 [[Home|Home]]
 
 Biomes
-* _[[Warped Forest|Biome-01-Warped-Forest]]_
+* _[[Warped & Crimson Forest|Warped-and-Crimson-Forest]]_
 * _[[Glowstone Canyon|Biome-02-Glowstone-Canyon]]_
 * _[[Basalt Deltas|Biome-03-Basalt-Deltas-(WIP)]]_
 * _[[Magma Isles|Biome-04-Magma-Isles]]_
