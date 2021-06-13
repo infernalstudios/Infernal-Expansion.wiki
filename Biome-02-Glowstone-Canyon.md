@@ -1,4 +1,4 @@
-<img src="https://cdn.discordapp.com/attachments/727239430372327434/851518476581601291/unknown.png" height="350.0px" align="left">
+<img src="https://cdn.discordapp.com/attachments/727239430372327434/851518476581601291/unknown.png" height="330.0px" align="left">
 
 # Glowstone Canyon
 Where most of the Nether only has Glowstone grow in small, sporadic blobs, this biome had the prime conditions for Glowstone to grow into massive Stalagmites and cover the walls, floors and ceiling. When creatures that survived off of Glowstone Dust emerged, they started chipping away at so much of the biome, the dust started getting sprayed and spread onto the ground. 
@@ -24,7 +24,7 @@ Still, if you can surpass those problems, the place offers tons of wonderful bui
 - Dullthorns - A thorny offshoot of Luminous Fungus that grows high and tall in the Canyon, which harms whoever dares touch it. It injects the Luminous effect directly into your veins, so be wary of it!
 
 ### Mobs
-- Blindsights
+- Blindsights - 
 - Glowsquitos
 - Blackstone Dwarfs
 
