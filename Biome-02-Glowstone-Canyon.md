@@ -1,4 +1,4 @@
-<img src="https://media.discordapp.net/attachments/723438791821361162/723606929871732748/Glowstone_Canyon.png?width=956&height=676" height="350.0px" align="left">
+<img src="https://cdn.discordapp.com/attachments/727239430372327434/851518476581601291/unknown.png" height="350.0px" align="left">
 
 # Glowstone Canyon
 Where most of the Nether only has Glowstone grow in small, sporadic blobs, this biome had the prime conditions for Glowstone to grow into massive Stalagmites and cover the walls, floors and ceiling. When creatures that survived off of Glowstone Dust emerged, they started chipping away at so much of the biome, the dust started getting sprayed and spread onto the ground. 
@@ -11,26 +11,29 @@ The Glowstone Canyon, our first brand new biome, will act as a biome of fragile 
 Still, if you can surpass those problems, the place offers tons of wonderful building blocks and utility items as a reward. Glowlight items repel Magma Cube, so be sure to wipe out as many Glowsquitos as you can when venturing into the Basalt Deltas!
 
 ### Blocks
-- Glowstone
-- Dimstone
-- Dullstone
-- Glowdust Sand
-- Unstable Glowdust Sand
-- Blackstone
-- Crumbling Blackstone
+- Glowstone - Luminescent stone that shines brightly via the Glowstone Dust found inside.
+- Dimstone - Glowstone that is partially missing the dust that allows it to glow, thus its name.
+- Dullstone - Glowstone that has become inert and hardened, lacking any dust or luminance.
+- Shimmer Sand - Glowstone Dust that has layered onto the ground of the biome.
+- Shimmer Stone - Shimmer Sand that has hardened due to pressure.
+- Shimmer Gravel - Crumbling Shimmer Sand that will collapse if stepped upon.
+- Blackstone - A brittle stone type that looks wonderful and can be used for furnaces and tools.
+
 ### Flora
-- Luminous Fungus
-- Dullthorns
+- Luminous Fungus - A new Fungus type proliferates the Canyon, and will give you the Luminous effect when brushed against. It also lights up when it senses movement!
+- Dullthorns - A thorny offshoot of Luminous Fungus that grows high and tall in the Canyon, which harms whoever dares touch it. It injects the Luminous effect directly into your veins, so be wary of it!
+
 ### Mobs
 - Blindsights
 - Glowsquitos
 - Blackstone Dwarfs
-- Skeletal Piglins
+
 ### Features
 - Death Pits
 - Ravines
-- Glowdust Pillars [TBA]
-- "Heaven" Portal Frames [TBA]
+- Glowdust Pillars
+- "Heaven" Portal Frames
+
 ### Ambience
-- [LudoCrypt - Spindle](https://ludocrypt.bandcamp.com/track/spindle) as Ambient Music
-- Lots of ambient drums, plucks, and heavenly synths as ambient sounds
+- [LudoCrypt - Spindle](https://ludocrypt.bandcamp.com/track/spindle) as ambient music.
+- Lots of ambient drums, plucks, and heavenly synths as ambient sounds.
