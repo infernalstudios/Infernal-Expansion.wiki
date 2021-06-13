@@ -2,12 +2,15 @@
 
 [[Home|Home]]
 
-Biomes
+Vanilla Biomes
 * _[[Warped & Crimson Forest|Warped-and-Crimson-Forest]]_
-* _[[Glowstone Canyon|Biome-02-Glowstone-Canyon]]_
 * _[[Basalt Deltas|Biome-03-Basalt-Deltas-(WIP)]]_
 * _[[Magma Isles|Biome-04-Magma-Isles]]_
 * _[[Soul Sand Valley|Biome-06-Soul-Sand-Valley]]_
+
+New Biomes
+* _[[Glowstone Canyon|Biome-02-Glowstone-Canyon]]_
+* _[[Magma Isles|Biome-04-Magma-Isles]]_
 * _[[Prospective Biomes|Prospective-Biomes]]_
 
 Mobs
