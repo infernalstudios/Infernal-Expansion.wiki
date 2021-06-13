@@ -17,7 +17,7 @@
 
 # Release 1 Mobs
 
-<img src="https://media.discordapp.net/attachments/723438791821361162/735569406490443957/New_mouth.png" width="220.0px" align="right">
+<img src="https://i.imgur.com/US0xbBU.png" width="220px" align="right">
 
 # Voline
 * Demeanor - Hostile
@@ -40,7 +40,7 @@ To Be Written.
 
 ---
 
-<img src="https://cdn.discordapp.com/attachments/760887679054774292/853459436492423168/shroomloin_2.png" width="280.0px" align="right">
+<img src="https://i.imgur.com/Z2D5Vp1.png" width="280px" align="right">
 
 # Shroomloin
 * Demeanor - Neutral
@@ -58,7 +58,7 @@ While they will retaliate on an individual basis if attacked directly, they will
 
 ---
 
-<img src="https://media.discordapp.net/attachments/723438791821361162/738845787039072256/warpbeetle_render.png" width="280.0px" align="right">
+<img src="https://i.imgur.com/jHuCKzO.png" width="280px" align="right">
 
 # Warpbeetle
 * Demeanor - Passive
@@ -78,7 +78,7 @@ Warpbeetles are passive Warped Forest mobs that peacefully wander through the gr
 ---
 
 
-<img src="https://media.discordapp.net/attachments/764954649152323614/799880209393254420/EmbodyRender.png" width="280.0px" align="right">
+<img src="https://i.imgur.com/14NEUWg.png" width="280px" align="right">
 
 # Embody
 * Demeanor - Hostile
@@ -100,7 +100,7 @@ Their drop, Soul Salt, allows you to "cure" Rotten Flesh into Cured Jerky, which
 ---
 
 
-<img src="https://media.discordapp.net/attachments/764954649152323614/799883328622297108/BasaltGiantRender.png" width="200.0px" align="right">
+<img src="https://i.imgur.com/hALnwTH.png" width="200px" align="right">
 
 # Basalt Giant
 * Demeanor - Neutral
@@ -122,7 +122,7 @@ Basalt Giants are huge golem-like monsters that roam the Basalt Deltas, protecti
 # Release 2 Mobs
 
 
-<img src="https://cdn.discordapp.com/attachments/760887679054774292/853459435615944745/GlowsquitoModel.png" width="260.0px" align="right">
+<img src="https://i.imgur.com/SXlYhNd.png" width="260px" align="right">
 
 # Glowsquito
 * Demeanor - Neutral
@@ -143,7 +143,7 @@ eventually to Dullstone. They also have a fascination with Shroomlight juice, wh
 ---
 
 
-<img src="https://cdn.discordapp.com/attachments/721873849628491808/822638333909008444/unknown.png" width="220.0px" align="right">
+<img src="https://i.imgur.com/DJgdBC5.png" width="220px" align="right">
 
 ## Blindsight
 * Demeanor - 
@@ -164,7 +164,7 @@ body to lure in Glowsquitos before using its strong legs and tongue to jump and 
 ---
 
 
-<img src="https://cdn.discordapp.com/attachments/723438791821361162/824041952277692437/Goodsilk_Redesign.png" width="300.0px" align="right">
+<img src="https://i.imgur.com/4XGkmE3.png" width="300px" align="right">
 
 ## Glowsilk Moth
 * Demeanor - 
@@ -185,7 +185,7 @@ Boasting one of the prettiest designs in the mod, the Glowsilk Moth is the key i
 ---
 
 
-<img src="https://cdn.discordapp.com/attachments/788243004996714517/823659928500830269/Blackstone_Dwarf_Flinging.png" width="250.0px" align="right">
+<img src="https://i.imgur.com/22fi49u.png" width="250px" align="right">
 
 ## Blackstone Dwarf
 * Demeanor - Hostile
@@ -206,7 +206,7 @@ Unfortunately, they had given life to monsters - The Dwarfs killed their creator
 
 ---
  # Release 4 Mobs
-<img src="https://cdn.discordapp.com/attachments/760887679054774292/853461982782947358/smolt.png" width="300.0px" align="right">
+<img src="https://i.imgur.com/CnYelgb.png" width="300px" align="right">
 
 ## Smolt
 * Demeanor - Passive
@@ -232,7 +232,7 @@ thrown as a portable explosive! It can also be attached to arrows to create expl
 # Release 5 Mobs
 
 
-<img src="https://cdn.discordapp.com/attachments/734237160764473455/805732554166632468/Drencher2.png" width="370.0px" align="right">
+<img src="https://i.imgur.com/RdbYJ2U.png" width="370px" align="right">
 
 ## Drencher
 * Demeanor - Hostile

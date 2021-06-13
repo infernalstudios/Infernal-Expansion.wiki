@@ -1,4 +1,4 @@
-<img src="https://cdn.discordapp.com/attachments/735008821591801936/812078128859447326/Frostburnt_Cove_Showcase.png" height="400.0px" align="left">
+<img src="https://i.imgur.com/kg0t9Jg.png" height="400px" align="left">
 
 # Frostburnt Cove
 

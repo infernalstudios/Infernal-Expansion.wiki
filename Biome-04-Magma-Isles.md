@@ -1,4 +1,4 @@
-<img src="https://cdn.discordapp.com/attachments/760887679054774292/791191338149740594/Magma_Isles.png" height="350.0px" align="left">
+<img src="https://i.imgur.com/K0ftxbD.png" height="350px" align="left">
 
 # Magma Isles
 The second new biome to be implemented, this land acts as close to a sanctuary for life in the Nether as it gets, with the body of the biome being made up of soul-purifying Scorching Scoria stone, which in addition to its inert counterpart can be used to make a whole new two pairs of full stone brick sets! 

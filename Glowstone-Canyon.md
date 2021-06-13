@@ -1,4 +1,4 @@
-<img src="https://cdn.discordapp.com/attachments/727239430372327434/851518476581601291/unknown.png" height="330.0px" align="left">
+<img src="https://i.imgur.com/PzNijkL.png" height="330px" align="left">
 
 # Glowstone Canyon
 Where most of the Nether only has Glowstone grow in small, sporadic blobs, this biome had the prime conditions for Glowstone to grow into massive Stalagmites and cover the walls, floors and ceiling. When creatures that survived off of Glowstone Dust emerged, they started chipping away at so much of the biome, the dust started getting sprayed and spread onto the ground. 
@@ -18,6 +18,8 @@ Still, if you can surpass those problems, the place offers tons of wonderful bui
 - Shimmer Stone - Shimmer Sand that has hardened due to pressure.
 - Shimmer Gravel - Crumbling Shimmer Sand that will collapse if stepped upon.
 - Blackstone - A brittle stone type that looks wonderful and can be used for furnaces and tools.
+
+All of these blocks (barring Shimmer Gravel) have brick variants, too!
 
 ### Flora
 - Luminous Fungus - A new Fungus type proliferates the Canyon, and will give you the Luminous effect when brushed against. It also lights up when it senses movement!

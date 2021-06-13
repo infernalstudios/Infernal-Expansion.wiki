@@ -1,4 +1,4 @@
-<img src="https://media.discordapp.net/attachments/757739275314921502/811353585529913374/sulfur_springs_mobs.png" height="400.0px" align="middle"><img src="https://media.discordapp.net/attachments/764954649152323614/815363108545495080/unknown.png" height="400.0px" align="middle"><img src="https://media.discordapp.net/attachments/757739275314921502/810099631870050324/showcase_2.png?width=1183&height=676" height="360.0px" align="middle">
+<img src="https://i.imgur.com/FzeUFt2.png" height="400px" align="middle"><img src="https://i.imgur.com/tXjsmzY.png" height="400px" align="middle"><img src="https://i.imgur.com/7f8SI1j.png" height="360px" align="middle">
 
 # Prospective Biomes
 Unconfirmed biomes that might see a future within the mod...

@@ -1,4 +1,4 @@
-<img src="https://cdn.discordapp.com/attachments/723438791821361162/743459405852573716/2020-07-29_11.png" height="400.0px" align="left">
+<img src="https://i.imgur.com/kgxbCmE.png" height="400px" align="left">
 
 # Soul Sand Valley
 
