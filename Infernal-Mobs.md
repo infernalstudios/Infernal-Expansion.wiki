@@ -5,14 +5,17 @@
 * [Warpbeetle](#warpbeetle)
 * [Embody](#embody)
 * [Basalt Giant](#basalt-giant)
+
 ### _**[Release 2](#release-2-mobs)**_
 * [Glowsquito](#glowsquito)
 * [Blindsight](#blindsight)
 * [Glowsilk Moth](#glowsilk-moth)
 * [Blackstone Dwarf](#blackstone-dwarf)
 
-# Release 1 Mobs
+### _**[Release 4](#release-4-mobs)**_
+* [Smolt](#smolt)
 
+# Release 1 Mobs
 
 <img src="https://media.discordapp.net/attachments/723438791821361162/735569406490443957/New_mouth.png" width="220.0px" align="right">
 
@@ -201,7 +204,7 @@ Unfortunately, they had given life to monsters - The Dwarfs killed their creator
 ### To Be Added
 Buildable Blackstone Dwarves.
 ---
- # Release 3 Mobs
+ # Release 4 Mobs
 <img src="https://cdn.discordapp.com/attachments/760887679054774292/853461982782947358/smolt.png" width="300.0px" align="right">
 
 ## Smolt
