@@ -1,11 +1,16 @@
 # Mobs
-* _**[Release 1](#release-1-mobs)**_
+### _**[Release 1](#release-1-mobs)**_
 * [Voline](#voline)
 * [Shroomloin](#shroomloin)
 * [Warpbeetle](#warpbeetle)
 * [Embody](#embody)
 * [Basalt Giant](#basalt-giant)
-* _**[Release 2](#release-2-mobs)**_
+### _**[Release 2](#release-2-mobs)**_
+* [Glowsquito](#glowsquito)
+* [Blindsight](#blindsight)
+* [Glowsilk Moth](#glowsilk-moth)
+* [Blackstone Dwarf](#blackstone-dwarf)
+
 # Release 1 Mobs
 
 
