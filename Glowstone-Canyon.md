@@ -37,5 +37,5 @@ All of these blocks (barring Shimmer Gravel) have brick variants, too!
 - "Heaven" Portal Frames - Remants from builders long gone sit as failed escape routes from the Nether into somewhere better... Perhaps you could bring them back if water was viable...
 
 ### Ambience
-- [Spindle by LudoCrypt](https://ludocrypt.bandcamp.com/track/spindle) plays as wonderful ambient music in the biome.
+- [Spindle by LudoCrypt](https://ludocrypt.bandcamp.com/track/spindle-remastered) plays as wonderful ambient music in the biome.
 - Lots of ambient drums, plucks, and heavenly synths as ambient sounds.
