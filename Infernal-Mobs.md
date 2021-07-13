@@ -15,6 +15,9 @@
 ### _**[Release 4](#release-4-mobs)**_
 * [Smolt](#smolt)
 
+### _**[Release 5](#release-4-mobs)**_
+* [Drencher](#drencher)
+
 # Release 1 Mobs
 
 <img src="https://i.imgur.com/US0xbBU.png" width="220px" align="right">
