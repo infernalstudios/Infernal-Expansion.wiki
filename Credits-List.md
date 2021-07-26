@@ -8,11 +8,15 @@
 - Merxlc
 - HellionGames
 - CaelTheQuail
+- LudoCrypt
 - Dayton_10
+- SwanX1
+
+### Assisted by:
 - Nekomaster
 - Reetam
-- SwanX1
-- LudoCrypt
+- TelepathicGrunt
+- Bob Mowzie
 
 ### Main Artists:
 - Nekomaster1000
