@@ -1,8 +1,8 @@
-# Welcome to the Infernal Expansion wiki!
+# Welcome to the [Infernal Expansion](https://www.curseforge.com/minecraft/mc-mods/infernal-expansion) wiki!
 
-<img src="https://i.imgur.com/8b1Urwh.png" height="350px" align="left">
+<img src="https://i.imgur.com/yBQfbKv.png" height="700px">
 
-## Infernal Expansion is a community-driven Vanilla+ styled Minecraft 1.16 mod-in-development for Forge that aims to expand the Nether beyond the scope of the Nether Update!
+## Infernal Expansion is a community-driven Vanilla+ styled Minecraft 1.16 mod for Forge that aims to expand the Nether beyond the original scope of the Nether Update!
 
 ### If you would like to contribute to the development of the mod with textures, models, ideas or perhaps most invaluably coding ability... 
 Come join our discord! https://discord.gg/UYGSn94
