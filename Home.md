@@ -1,4 +1,4 @@
-# Welcome to the [Infernal Expansion](https://www.curseforge.com/minecraft/mc-mods/infernal-expansion) wiki!
+# Welcome to the [Infernal](https://www.curseforge.com/minecraft/mc-mods/infernal-expansion) [Expansion](https://modrinth.com/mod/infernalexpansion) wiki!
 
 <img src="https://i.imgur.com/yBQfbKv.png" height="500px">
 
