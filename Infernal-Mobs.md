@@ -134,9 +134,8 @@ Basalt Giants are huge golem-like monsters that roam the Basalt Deltas, protecti
 * Knockback - 1.5
 * Speed - 0.6
 * Will Attack - anything that has the luminous effect
-* Will be Attacked by - 
-* Scared of - 
-* Tempted by - 
+* Will be Attacked by - Blindsight, Blackstone Dwarf
+* Tempted by - Shroomlight Tears
 * Drop - Glowcoke
 
 ### About
@@ -149,15 +148,12 @@ eventually to Dullstone. They also have a fascination with Shroomlight juice, wh
 <img src="https://i.imgur.com/DJgdBC5.png" width="220px" align="right">
 
 ## Blindsight
-* Demeanor - 
-* Health points - 16
-* Attack strength - 3
+* Demeanor - Hostile
+* Health points -24
+* Attack strength - 2
 * Knockback - 1.5
 * Speed - 0.9
-* Will Attack - Glowsquitos
-* Will be Attacked by - 
-* Scared of - 
-* Tempted by - 
+* Will Attack - Glowsquitos, Player
 * Drop - Blindsight Tongue
 
 ### About
@@ -170,16 +166,11 @@ body to lure in Glowsquitos before using its strong legs and tongue to jump and 
 <img src="https://i.imgur.com/4XGkmE3.png" width="300px" align="right">
 
 ## Glowsilk Moth
-* Demeanor - 
-* Health points - 
-* Attack strength - 
-* Knockback - 
-* Speed - 
-* Will Attack - 
+* Demeanor - Passive
+* Health points - 6
+* Speed -  1.3
 * Will be Attacked by - 
-* Scared of - 
-* Tempted by - 
-* Drop - 
+* Drop - Moth Dust
 
 ### 
 Boasting one of the prettiest designs in the mod, the Glowsilk Moth is the key ingredient in unlocking the power of the Luminous effect via its drop, Moth Dust! Its cocoons can also be found deep underground. When harvested, its titular Glowsilk can be used to create a new type of bow that shoots arrows that leave a path of light in their wake, inflicting Luminous on their hit targets!
@@ -192,10 +183,10 @@ Boasting one of the prettiest designs in the mod, the Glowsilk Moth is the key i
 
 ## Blackstone Dwarf
 * Demeanor - Hostile
-* Health points - N/A
-* Attack strength -
+* Health points - 40
+* Attack strength - 10
 * Knockback - 
-* Speed - 
+* Speed - 0.4
 * Will Attack - Piglins, Glowsquitos.
 * Drop - Golden Apple
 
