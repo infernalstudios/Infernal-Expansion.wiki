@@ -169,7 +169,6 @@ body to lure in Glowsquitos before using its strong legs and tongue to jump and 
 * Demeanor - Passive
 * Health points - 6
 * Speed -  1.3
-* Will be Attacked by - 
 * Drop - Moth Dust
 
 ### 
