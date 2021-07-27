@@ -6,5 +6,5 @@
 ... Nether Portals don't work at all, you need to find the End Island Portal.
 ## Infernal Hardcore
 ... Same but you die permanently(?)
-### Max Height Nether World Option
+## Max Height Nether World Option
 Exactly as it sounds, increases the height of the nether to max for a surreal nether experience
