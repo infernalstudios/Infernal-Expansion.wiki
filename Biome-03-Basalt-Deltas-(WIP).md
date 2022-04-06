@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/boDfWKo.png" height="350px" align="left">
+<img src="https://i.imgur.com/boDfWKo.png" height="350px" align="left">  
 
 # Basalt Deltas
 Inactive mountainous volcanoes filled to the brim with lava and magma, which is incidentally infested with Magma Cubes that are warded off by the ancient Basalt Giants, who kick them away with might. The biome is also home to the docile Smolts, who the Giants protect and feed with Magma Cream.
@@ -24,8 +24,3 @@ Inactive mountainous volcanoes filled to the brim with lava and magma, which is 
 
 ### Mobs
 - **[Basalt Giant](https://github.com/infernalexp/Infernal-Expansion/wiki/Infernal-Mobs#basalt-giant)**
-- **[Smolt](https://github.com/infernalexp/Infernal-Expansion/wiki/Infernal-Mobs#smolt)** [TBA]
-
-### Sub-biome - Delta Shores [TBA]
-<img src="https://cdn.discordapp.com/attachments/727239430372327434/779055139310141510/unknown.png" height="300px" align="left">
-A more desolate equivalent of its Basalt-rich counterpart, the Delta Shores are a far flatter, easier to navigate biome than its big brother. It contains no mobs, thus making it the most peaceful (and empty) biome in the Nether, giving you some breathing room between the Endermen of the Warped Forest and the Hoglins of the Crimson Forest. The shores are primarily made up of the Silt block, which can be smelted into Glass just like sand!
