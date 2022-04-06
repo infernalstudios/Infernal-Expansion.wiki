@@ -12,12 +12,6 @@
 * [Glowsilk Moth](#glowsilk-moth)
 * [Blackstone Dwarf](#blackstone-dwarf)
 
-### _**[Release 4](#release-4-mobs)**_
-* [Smolt](#smolt)
-
-### _**[Release 5](#release-4-mobs)**_
-* [Drencher](#drencher)
-
 # Release 1 Mobs
 
 <img src="https://i.imgur.com/US0xbBU.png" width="220px" align="right">
@@ -39,7 +33,7 @@
 Voline are a common hostile Nether Waste mob with a ravenous appetite for Magma Cream. Holding this item out in front of them will stop them from attacking you, as they'll be fixated on the Cream. As the potion is made of the stuff, they will attack anything that is doused in Fire Resistance potions, prioritizing doing so over ever attacking you. They're small and fast, but can be dealt with relatively easily if you're attentive around them.
 
 ### Incapacitating and Gold Conversion
-To Be Written.
+By feeding them Magma Cream or Gold Items, they'll become fatter and slower, eventually giving out to their own doziness and emitting smoke! In this state, you can safely feed them gold items, in which they'll spit out nuggets and Molten Gold Clusters, of which 2 can be used to craft the blindsight Tongue Whip, or simply craft 3 back into a Gold Ingot.
 
 ---
 
@@ -69,14 +63,13 @@ While they will retaliate on an individual basis if attacked directly, they will
 * Knockback - 1.5
 * Speed - 0.4
 * Spawn in Groups of - 1
-* Will be Attacked by - Spider
+* Will Attack - Spiders
+* Will be Attacked by - Spiders
 * Weakness - Bane of Arthopods
 * Tempted by - Crimson Fungus
-* Drop - Warplate [TBA]
+* Drop - Warped Fungus
 ### About
 Warpbeetles are passive Warped Forest mobs that peacefully wander through the groves. Attacking them will force them to teleport away in panic like an Enderman.
-### To be Added
-- Warplate - Allows you to Warp-Dash.
 
 ---
 
@@ -94,12 +87,9 @@ Warpbeetles are passive Warped Forest mobs that peacefully wander through the gr
 * Will be Attacked by - Ghasts and Skeletons
 * Drop - Soul Salt Clumps
 ### About
-Embodies spawn en-mass as they rise from the sand in a half-baked, crumbling body that serves as a temporary vessel, designed with the sole purpose of bringing you down into their "home" with them. Their loose corporeal form makes them easy to take out, as they can be defeated with a single swing from a Stone Sword. Just make sure you're ready to multi-task, as they'll be crawling at you from all angles!
+Embodies spawn en-mass as they rise from the sand in a half-baked, crumbling body that serves as a temporary vessel, designed with the sole purpose of bringing you down into their "home" with them. Their loose corporeal form makes them easy to take out, but just make sure you're ready to multi-task, as they'll be crawling at you from all angles and at varying speeds!
 
 Their drop, Soul Salt, allows you to "cure" Rotten Flesh into Cured Jerky, which gives you a temporary rush of Speed II!
-
-### To be Added
-- Charon buffing
 ---
 
 
@@ -114,10 +104,10 @@ Their drop, Soul Salt, allows you to "cure" Rotten Flesh into Cured Jerky, which
 * Height - 4-6 Blocks tall
 * Spawn in Groups of - 1
 * Will Attack - Those who hurt it or the (TBA) Smolts
-* Drop - Infernal Heart (TBA)
+* Drop - Basalt
 
 ### About
-Basalt Giants are huge golem-like monsters that roam the Basalt Deltas, protecting them from the invasive Magma Cubes and kicking them back into the Lava Ocean whence they came (if they don't end up killing them first.) They'll deliver a similar fate unto you should you trifle with them or dare hurt their precious Smolts.
+Basalt Giants are huge golem-like monsters that roam the Basalt Deltas, protecting them from the invasive Magma Cubes and kicking them back into the Lava Ocean whence they came (if they don't end up killing them first.) They'll deliver a similar fate unto you should you trifle with them.
 
 ###
 ---
@@ -193,59 +183,3 @@ Boasting one of the prettiest designs in the mod, the Glowsilk Moth is the key i
 Dazzled by the power of the ancient and mysterious Basalt Giants, the Piglins set out to create a facsimile of their own using the magical power of gold infused with a strange fruit from another dimension, and their favourite black stone found in abundance in the Basalt Deltas and Glowstone Canyons... The result was the Blackstone Dwarf! 
 
 Unfortunately, they had given life to monsters - The Dwarfs killed their creators and destroyed their homes, leaving nothing but ruins even more desolate than the already decimated Bastion Remnants. Now, they wander the Glowstone Canyons whence their material came, and if they can find one, wander to nearby Basalt Deltas to feel at home with their Basalt brethren, sometimes shedding their Piglin-resembling ears and snout to fit further in.
-
-### To Be Added
-- Buildable Blackstone Dwarves.
-
----
- # Release 4 Mobs
-<img src="https://i.imgur.com/CnYelgb.png" width="300px" align="right">
-
-## Smolt
-* Demeanor - Passive
-* Health points - N/A
-* Attack strength - N/A
-* Knockback - N/A
-* Speed - N/A
-* Will Attack - N/A
-* Will be Attacked by - N/A
-* Scared of - N/A
-* Tempted by - N/A
-* Drop - Shrivelled Smolt
-
-###
-A magmatic gastropod that crawls along the pillars of the Basalt Deltas harmlessly... Until
-you mess with it! When provoked, it creates a massive explosion that'll wipe out anything in
-the vicinity... Except for itself! Resilient little bugger. Should you dampen its mood with a
-water bottle, it'll turn into a Basmolt, an item that can be picked up, carried around, and
-thrown as a portable explosive! It can also be attached to arrows to create explosive arrows!
-
-###
----
-# Release 5 Mobs
-
-
-<img src="https://i.imgur.com/RdbYJ2U.png" width="370px" align="right">
-
-## Drencher
-* Demeanor - Hostile
-* Health points - N/A
-* Attack strength - N/A
-* Knockback - N/A
-* Speed - N/A
-* Will Attack - Mobs riding Striders
-* Will be Attacked by - N/A
-* Scared of - N/A
-* Tempted by - N/A
-* Drop - Trencher's Eye
-
-### 
-White, skeleton-like fish that reside in lava lakes and oceans. If they spot a Strider, they'll
-jump and dive like a dolphin as they approach their prey before latching onto the Strider's
-thick legs, causing it Slowness. At this point, the only way to dislodge the critter is to do it by
-hand or by blade. They will also stand upright on shore when idle, imitating Quartz
-speleothems. Upon being startled, they jump back into lava and swim away quickly. Killing a
-Drencher will yield its Drencher's Eye, a unique potion ingredient for making Potions of Lava
-Sight.
-
-### 
