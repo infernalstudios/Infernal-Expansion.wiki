@@ -3,6 +3,7 @@
 [[Home|Home]]
 
 Vanilla Biomes
+* _[[Nether Wastes|Nether-Wastes]]_
 * _[[Crimson & Warped Forest|Warped-and-Crimson-Forest]]_
 * _[[Basalt Deltas|Basalt-Deltas]]_
 * _[[Soul Sand Valley|Soul Sand Valley]]_
