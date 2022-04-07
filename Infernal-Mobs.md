@@ -90,6 +90,7 @@ Warpbeetles are passive Warped Forest mobs that peacefully wander through the gr
 Embodies spawn en-mass as they rise from the sand in a half-baked, crumbling body that serves as a temporary vessel, designed with the sole purpose of bringing you down into their "home" with them. Their loose corporeal form makes them easy to take out, but just make sure you're ready to multi-task, as they'll be crawling at you from all angles and at varying speeds!
 
 Their drop, Soul Salt, allows you to "cure" Rotten Flesh into Cured Jerky, which gives you a temporary rush of Speed II!
+
 ---
 
 
