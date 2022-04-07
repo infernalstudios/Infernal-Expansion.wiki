@@ -28,6 +28,7 @@ All of these blocks (barring Shimmer Gravel) have brick variants, too!
 ### Mobs
 - [Blindsights](https://github.com/infernalexp/Infernal-Expansion/wiki/Infernal-Mobs#blindsight)
 - [Glowsquitos](https://github.com/infernalexp/Infernal-Expansion/wiki/Infernal-Mobs#glowsquito)
+- [Glowsilk Moths](https://github.com/infernalexp/Infernal-Expansion/wiki/Infernal-Mobs#glowsilk-moth)
 - [Blackstone Dwarfs](https://github.com/infernalexp/Infernal-Expansion/wiki/Infernal-Mobs#blackstone-dwarf)
 
 ### Features
