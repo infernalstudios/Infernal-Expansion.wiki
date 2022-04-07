@@ -40,6 +40,7 @@
 - Concept Art: Krillo
 - Base Texture: Krillo
 - Model, Full Texture: Nekomaster
+- Revised Texture: Sheddmer
 
 ## Warpbeetle
 - Concept: Nekomaster, AxolotlOverlord
@@ -54,43 +55,33 @@
 - Model: JonahFuses
 - Texture: Nekomaster, Frenderman
 
-## Skeletal Piglin
-- Concept, Model: Nekomaster
-- Texture: Mojang Studios, Nekomaster
-
 ## Glowsquito
 - Concept Art: Nekomaster
 - Model: Isopodmancer
-- Texture: Isopodmancer, Nekomaster
+- Texture: Isopodmancer, Nekomaster, Luxintrus
 
 ## Blindsight
 - Concept, Model, Texture: Nekomaster
 
-## Smolt
-- Concept: Hellpandaman
-- Concept Art, Texture: Nekomaster
-- Model: yaheg
-
-## Glaw
-- Concept Art: GLaDOS Edition
-- Model, Texture: Sheddmer, Nekomaster
-
-## Pyrno
-- Concept Art: Nekomaster
-- Model, Texture: Sheddmer
-
-## Cerobeetle
-- Concept: Nekomaster
-- Model, Texture: Hooplurd, the MilkBringer
-- Texture Tweaks: Nekomaster
+## Glowsilk Moth
+- Concept, Model, Textures: Harpsi
 
 # Biomes
 ## Glowstone Canyon
 - Concept & Art: Nekomaster
 - Initial Textures: Nekomaster
 - Revised Textures: Sheddmer, Baconkami
-- Additional Textures: Nekomaster
 - Sounds & Music: LudoCrypt
+
+# Weapons
+## Ascus Bomb
+- Textures - Nekomaster
+
+## Blindsight Tongue Whip
+- Textures - Nekomaster
+
+## Glowsilk Bow
+- Textures - Nekomaster
 
 # Paintings
 - Two Pyrno: LazTheArtist
