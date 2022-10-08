@@ -30,7 +30,7 @@
 * Drop - Gold Nugget
 
 ### About
-Voline are a common hostile Nether Waste mob with a ravenous appetite for Magma Cream. Holding this item out in front of them will stop them from attacking you, as they'll be fixated on the Cream. As the potion is made of the stuff, they will attack anything that is doused in Fire Resistance potions, prioritizing doing so over ever attacking you. They're small and fast, but can be dealt with relatively easily if you're attentive around them.
+Voline are a common hostile Nether Waste mob with a ravenous appetite for Magma Cream. As the potion is made of the stuff, they will attack anything that is doused in the Fire Resistance effect, prioritizing doing so over even attacking you. They're small and fast, but can be dealt with relatively easily if you're attentive around them.
 
 ### Incapacitating and Gold Conversion
 By feeding them Magma Cream or Gold Items, they'll become fatter and slower, eventually giving out to their own doziness and emitting smoke! In this state, you can safely feed them gold items, in which they'll spit out nuggets and Molten Gold Clusters, of which 2 can be used to craft the blindsight Tongue Whip, or simply craft 3 back into a Gold Ingot.
